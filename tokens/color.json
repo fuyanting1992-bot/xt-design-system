@@ -1,0 +1,140 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "$description": "Xtransfer App 颜色 Token — 来源 Figma「Color 颜色」node 1:94",
+  "color": {
+    "brand": {
+      "primary": {
+        "$value": "#FF7A00",
+        "$type": "color",
+        "$description": "品牌主色。用于一级头部、按钮、icon、文字链"
+      },
+      "primary-bg": {
+        "$value": "#FFF2E5",
+        "$type": "color",
+        "$description": "品牌浅色背景（主色 +90% 白）"
+      },
+      "scale": {
+        "100": { "$value": "#FF7A00", "$type": "color", "$description": "色阶 100% — 重要/第一层级" },
+        "90": { "$value": "#FF871A", "$type": "color", "$description": "色阶 90% — 重要" },
+        "80": { "$value": "#FF9533", "$type": "color", "$description": "色阶 80% — 一般/第二层级" },
+        "70": { "$value": "#FFA24D", "$type": "color", "$description": "色阶 70% — 一般" },
+        "60": { "$value": "#FFAF66", "$type": "color", "$description": "色阶 60% — 一般" },
+        "50": { "$value": "#FFBD80", "$type": "color", "$description": "色阶 50% — 一般；线框标签" },
+        "40": { "$value": "#FFCA99", "$type": "color", "$description": "色阶 40% — 较弱/第三层级" },
+        "30": { "$value": "#FFD7B3", "$type": "color", "$description": "色阶 30% — 较弱" },
+        "20": { "$value": "#FFE5CC", "$type": "color", "$description": "色阶 20% — 较弱" },
+        "10": { "$value": "#FFF2E5", "$type": "color", "$description": "色阶 10% — 较弱；浅色背景标签" }
+      },
+      "gradient": {
+        "primary": {
+          "$value": "linear-gradient(90deg, #FF9533 0%, #FF7A00 100%)",
+          "$type": "color",
+          "$description": "品牌主色渐变。用于一级头部、按钮"
+        }
+      }
+    },
+    "functional": {
+      "info": {
+        "$value": "#0092FF",
+        "$type": "color",
+        "$description": "辅助色-蓝。时间等待、信息提示"
+      },
+      "info-bg": {
+        "$value": "#E5F4FF",
+        "$type": "color",
+        "$description": "辅助色-蓝 浅色背景（+90% 白）"
+      },
+      "warning": {
+        "$value": "#FFA800",
+        "$type": "color",
+        "$description": "辅助色-黄。警告提示"
+      },
+      "warning-bg": {
+        "$value": "#FFF6E5",
+        "$type": "color",
+        "$description": "辅助色-黄 浅色背景（+90% 白）"
+      },
+      "error": {
+        "$value": "#FF4D4D",
+        "$type": "color",
+        "$description": "辅助色-红。错误提示"
+      },
+      "error-bg": {
+        "$value": "#FFEDED",
+        "$type": "color",
+        "$description": "辅助色-红 浅色背景（+90% 白）"
+      },
+      "success": {
+        "$value": "#00CC6F",
+        "$type": "color",
+        "$description": "辅助色-绿。成功提示"
+      },
+      "success-bg": {
+        "$value": "#E5FAF1",
+        "$type": "color",
+        "$description": "辅助色-绿 浅色背景（+90% 白）"
+      },
+      "gradient": {
+        "info": {
+          "$value": "linear-gradient(90deg, #33B3FF 0%, #0092FF 100%)",
+          "$type": "color",
+          "$description": "蓝色渐变"
+        },
+        "error": {
+          "$value": "linear-gradient(90deg, #FF8080 0%, #FF4D4D 100%)",
+          "$type": "color",
+          "$description": "红色渐变"
+        }
+      }
+    },
+    "text": {
+      "primary": {
+        "$value": "#222222",
+        "$type": "color",
+        "$description": "主要信息：标题、主要内容"
+      },
+      "secondary": {
+        "$value": "#666666",
+        "$type": "color",
+        "$description": "次要信息：段落信息、内容文案"
+      },
+      "tertiary": {
+        "$value": "#999999",
+        "$type": "color",
+        "$description": "辅助性文案"
+      },
+      "disabled": {
+        "$value": "#CCCCCC",
+        "$type": "color",
+        "$description": "不可点击、表单线、暗提示"
+      },
+      "inverse": {
+        "$value": "#FFFFFF",
+        "$type": "color",
+        "$description": "反白色，用于深色背景上的文字"
+      }
+    },
+    "surface": {
+      "divider": {
+        "$value": "#E2E2E2",
+        "$type": "color",
+        "$description": "分割线"
+      },
+      "bg": {
+        "$value": "#F5F5F5",
+        "$type": "color",
+        "$description": "全局背景色"
+      },
+      "bg-list": {
+        "$value": "#F9F9F9",
+        "$type": "color",
+        "$description": "列表背景、推荐语"
+      },
+      "white": {
+        "$value": "#FFFFFF",
+        "$type": "color",
+        "$description": "白色背景/卡片"
+      }
+    }
+  }
+}

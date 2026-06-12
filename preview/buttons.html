@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Xtransfer App — Button 预览</title>
+  <link rel="stylesheet" href="../dist/colors.css" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+      background: var(--xt-color-bg);
+      color: var(--xt-color-text-primary);
+      padding: 32px;
+    }
+    h1 { font-size: 24px; margin-bottom: 8px; }
+    .sub { color: var(--xt-color-text-secondary); font-size: 14px; margin-bottom: 32px; }
+    section { margin-bottom: 36px; }
+    h2 { font-size: 16px; margin-bottom: 12px; }
+    .row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      border: none;
+      cursor: default;
+      font-weight: 600;
+      white-space: nowrap;
+      transition: background .15s;
+    }
+    .btn-pill { border-radius: 9999px; }
+    .btn-rounded { border-radius: 8px; }
+    .btn-lg { height: 48px; padding: 0 24px; font-size: 16px; }
+    .btn-md { height: 40px; padding: 0 20px; font-size: 15px; }
+    .btn-sm { height: 32px; padding: 0 16px; font-size: 14px; font-weight: 500; }
+    .btn-xs { height: 28px; padding: 0 12px; font-size: 12px; font-weight: 500; }
+    .btn-primary {
+      background: var(--xt-gradient-brand-primary);
+      color: var(--xt-color-text-inverse);
+    }
+    .btn-secondary {
+      background: var(--xt-color-brand-primary-bg);
+      color: var(--xt-color-brand-primary);
+    }
+    .btn-outline {
+      background: transparent;
+      color: var(--xt-color-brand-primary);
+      border: 1px solid var(--xt-color-brand-primary);
+    }
+    .btn-neutral {
+      background: var(--xt-color-white);
+      color: var(--xt-color-text-primary);
+    }
+    .btn-neutral-outline {
+      background: transparent;
+      color: var(--xt-color-text-secondary);
+      border: 1px solid var(--xt-color-divider);
+    }
+    .btn-text {
+      background: transparent;
+      color: var(--xt-color-brand-primary);
+    }
+    .btn-disabled {
+      background: var(--xt-color-bg);
+      color: var(--xt-color-text-disabled);
+    }
+    .btn-fill { width: 384px; max-width: 100%; }
+    .btn-w140 { width: 140px; }
+    .btn-w120 { width: 120px; }
+    .icon { width: 16px; height: 16px; border: 1.5px solid currentColor; border-radius: 50%; opacity: .8; }
+    .token { font-family: ui-monospace, monospace; font-size: 11px; color: var(--xt-color-text-tertiary); margin-top: 4px; }
+    .dark-panel {
+      background: #2a2a2a;
+      padding: 20px;
+      border-radius: 8px;
+      margin-top: 8px;
+    }
+    .dark-panel .btn-neutral-outline { color: #fff; border-color: rgba(255,255,255,.6); }
+  </style>
+</head>
+<body>
+  <h1>Xtransfer App Button</h1>
+  <p class="sub">来源 Figma「Button 按钮」node 1:95 · iOS 对应 <code>XTButton</code></p>
+
+  <section>
+    <h2>尺寸 Size</h2>
+    <div class="row">
+      <button class="btn btn-pill btn-lg btn-primary">大按钮适配</button>
+      <button class="btn btn-pill btn-md btn-primary">中按钮适配</button>
+      <button class="btn btn-pill btn-sm btn-primary">小按钮适配</button>
+      <button class="btn btn-pill btn-xs btn-primary">极小按钮</button>
+    </div>
+    <div class="token">XTButtonSize: .large · .medium · .small · .extraSmall</div>
+  </section>
+
+  <section>
+    <h2>类型 Variant</h2>
+    <div class="row">
+      <button class="btn btn-pill btn-md btn-primary">主按钮 primary</button>
+      <button class="btn btn-pill btn-md btn-secondary">次按钮 secondary</button>
+      <button class="btn btn-pill btn-md btn-outline">线框 outline</button>
+      <button class="btn btn-pill btn-md btn-neutral">中性 neutral</button>
+      <button class="btn btn-pill btn-md btn-neutral-outline">中性线框</button>
+      <button class="btn btn-pill btn-md btn-text">文字 text</button>
+      <button class="btn btn-pill btn-md btn-disabled">禁用 disabled</button>
+    </div>
+  </section>
+
+  <section>
+    <h2>图标 Icon</h2>
+    <div class="row">
+      <button class="btn btn-pill btn-md btn-primary"><span class="icon"></span>左图标</button>
+      <button class="btn btn-pill btn-md btn-primary">右图标<span class="icon"></span></button>
+      <button class="btn btn-pill btn-md btn-outline">刷新<span class="icon"></span></button>
+    </div>
+    <div class="token">XTButtonIcon.system("arrow.clockwise", position: .trailing)</div>
+  </section>
+
+  <section>
+    <h2>宽度 Width</h2>
+    <div class="row">
+      <button class="btn btn-pill btn-lg btn-primary btn-fill">最多12字384px</button>
+    </div>
+    <div class="row">
+      <button class="btn btn-pill btn-md btn-primary btn-w140">140px</button>
+      <button class="btn btn-pill btn-md btn-outline btn-w120">120px</button>
+      <button class="btn btn-pill btn-md btn-primary">适配 hug</button>
+    </div>
+    <div class="token">XTButtonWidth: .hug · .fill(max: 384) · .fixed(140)</div>
+  </section>
+
+  <section>
+    <h2>深色背景展示</h2>
+    <div class="dark-panel row">
+      <button class="btn btn-pill btn-md btn-primary">主按钮</button>
+      <button class="btn btn-pill btn-md btn-neutral-outline">线框反色</button>
+    </div>
+  </section>
+</body>
+</html>

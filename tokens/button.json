@@ -1,0 +1,92 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "$description": "Xtransfer App Button Token — 来源 Figma「Button 按钮」node 1:95",
+  "button": {
+    "size": {
+      "large": {
+        "height": { "$value": "48", "$type": "dimension", "$description": "大按钮" },
+        "fontSize": { "$value": "16", "$type": "dimension" },
+        "fontWeight": { "$value": "600", "$type": "fontWeight" },
+        "paddingX": { "$value": "24", "$type": "dimension" },
+        "iconSize": { "$value": "18", "$type": "dimension" },
+        "iconGap": { "$value": "6", "$type": "dimension" },
+        "maxWidth": { "$value": "384", "$type": "dimension", "$description": "最多12字" }
+      },
+      "medium": {
+        "height": { "$value": "40", "$type": "dimension", "$description": "中按钮" },
+        "fontSize": { "$value": "15", "$type": "dimension" },
+        "fontWeight": { "$value": "600", "$type": "fontWeight" },
+        "paddingX": { "$value": "20", "$type": "dimension" },
+        "iconSize": { "$value": "16", "$type": "dimension" },
+        "iconGap": { "$value": "4", "$type": "dimension" }
+      },
+      "small": {
+        "height": { "$value": "32", "$type": "dimension", "$description": "小按钮" },
+        "fontSize": { "$value": "14", "$type": "dimension" },
+        "fontWeight": { "$value": "500", "$type": "fontWeight" },
+        "paddingX": { "$value": "16", "$type": "dimension" },
+        "iconSize": { "$value": "14", "$type": "dimension" },
+        "iconGap": { "$value": "4", "$type": "dimension" }
+      },
+      "extraSmall": {
+        "height": { "$value": "28", "$type": "dimension", "$description": "极小按钮" },
+        "fontSize": { "$value": "12", "$type": "dimension" },
+        "fontWeight": { "$value": "500", "$type": "fontWeight" },
+        "paddingX": { "$value": "12", "$type": "dimension" },
+        "iconSize": { "$value": "12", "$type": "dimension" },
+        "iconGap": { "$value": "2", "$type": "dimension" }
+      }
+    },
+    "shape": {
+      "pill": { "$value": "9999", "$type": "dimension", "$description": "胶囊形，圆角 = 高度/2" },
+      "rounded": {
+        "large": { "$value": "8", "$type": "dimension" },
+        "medium": { "$value": "8", "$type": "dimension" },
+        "small": { "$value": "6", "$type": "dimension" },
+        "extraSmall": { "$value": "6", "$type": "dimension" }
+      }
+    },
+    "border": {
+      "width": { "$value": "1", "$type": "dimension" }
+    },
+    "width": {
+      "fixed120": { "$value": "120", "$type": "dimension" },
+      "fixed140": { "$value": "140", "$type": "dimension" }
+    },
+    "variant": {
+      "primary": {
+        "background": { "$value": "{color.brand.gradient.primary}", "$type": "color" },
+        "foreground": { "$value": "{color.text.inverse}", "$type": "color" },
+        "pressedBackground": { "$value": "#FF871A", "$type": "color" }
+      },
+      "secondary": {
+        "background": { "$value": "{color.brand.primary-bg}", "$type": "color" },
+        "foreground": { "$value": "{color.brand.primary}", "$type": "color" },
+        "pressedBackground": { "$value": "#FFE5CC", "$type": "color" }
+      },
+      "outline": {
+        "background": { "$value": "transparent", "$type": "color" },
+        "foreground": { "$value": "{color.brand.primary}", "$type": "color" },
+        "border": { "$value": "{color.brand.primary}", "$type": "color" }
+      },
+      "neutral": {
+        "background": { "$value": "{color.surface.white}", "$type": "color" },
+        "foreground": { "$value": "{color.text.primary}", "$type": "color" },
+        "pressedBackground": { "$value": "{color.surface.bg-list}", "$type": "color" }
+      },
+      "neutralOutline": {
+        "background": { "$value": "transparent", "$type": "color" },
+        "foreground": { "$value": "{color.text.secondary}", "$type": "color" },
+        "border": { "$value": "{color.surface.divider}", "$type": "color" }
+      },
+      "text": {
+        "background": { "$value": "transparent", "$type": "color" },
+        "foreground": { "$value": "{color.brand.primary}", "$type": "color" }
+      },
+      "disabled": {
+        "background": { "$value": "{color.surface.bg}", "$type": "color" },
+        "foreground": { "$value": "{color.text.disabled}", "$type": "color" }
+      }
+    }
+  }
+}

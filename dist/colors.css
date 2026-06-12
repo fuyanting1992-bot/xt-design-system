@@ -1,0 +1,56 @@
+/**
+ * Xtransfer App Color Tokens
+ * Source: Figma「Color 颜色」— fileKey Ae9GhgyjlmHzTxxZr3WlTB, node 1:94
+ *
+ * Usage:
+ *   import './dist/colors.css';
+ *   color: var(--xt-color-text-primary);
+ */
+
+:root {
+  /* Brand 品牌色 */
+  --xt-color-brand-primary: #FF7A00;
+  --xt-color-brand-primary-bg: #FFF2E5;
+
+  /* Brand scale 色阶 */
+  --xt-color-brand-100: #FF7A00;
+  --xt-color-brand-90: #FF871A;
+  --xt-color-brand-80: #FF9533;
+  --xt-color-brand-70: #FFA24D;
+  --xt-color-brand-60: #FFAF66;
+  --xt-color-brand-50: #FFBD80;
+  --xt-color-brand-40: #FFCA99;
+  --xt-color-brand-30: #FFD7B3;
+  --xt-color-brand-20: #FFE5CC;
+  --xt-color-brand-10: #FFF2E5;
+
+  /* Brand gradient */
+  --xt-gradient-brand-primary: linear-gradient(90deg, #FF9533 0%, #FF7A00 100%);
+
+  /* Functional 辅助色 */
+  --xt-color-info: #0092FF;
+  --xt-color-info-bg: #E5F4FF;
+  --xt-color-warning: #FFA800;
+  --xt-color-warning-bg: #FFF6E5;
+  --xt-color-error: #FF4D4D;
+  --xt-color-error-bg: #FFEDED;
+  --xt-color-success: #00CC6F;
+  --xt-color-success-bg: #E5FAF1;
+
+  /* Functional gradients */
+  --xt-gradient-info: linear-gradient(90deg, #33B3FF 0%, #0092FF 100%);
+  --xt-gradient-error: linear-gradient(90deg, #FF8080 0%, #FF4D4D 100%);
+
+  /* Text 文字色 */
+  --xt-color-text-primary: #222222;
+  --xt-color-text-secondary: #666666;
+  --xt-color-text-tertiary: #999999;
+  --xt-color-text-disabled: #CCCCCC;
+  --xt-color-text-inverse: #FFFFFF;
+
+  /* Surface 背景/分割 */
+  --xt-color-divider: #E2E2E2;
+  --xt-color-bg: #F5F5F5;
+  --xt-color-bg-list: #F9F9F9;
+  --xt-color-white: #FFFFFF;
+}
